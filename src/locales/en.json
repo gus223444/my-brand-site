@@ -7,12 +7,12 @@
     },
     "header": {
         "menus": [
-            "About",
+            "About Us",
             "Business",
-            "Sustainability",
+            "ESG Management",
             "Projects",
-            "Contact",
-            "Newsroom"
+            "Contact & Careers",
+            "Media Center"
         ]
     },
     "hero": {
@@ -20,150 +20,151 @@
             {
                 "eyebrow": "VISION 2030",
                 "title": [
-                    "Building trust through technology,",
-                    "setting tomorrow's standard"
+                    "A world-class construction company",
+                    "of flawless quality"
                 ],
-                "desc": "From materials to finished products, HANGYEOL builds a solid foundation for industry."
+                "desc": "From start to finish, Hanshin Engineering builds on solid fundamentals."
             },
             {
-                "eyebrow": "GLOBAL NETWORK",
+                "eyebrow": "Hanshin Engineering's Building Business",
                 "title": [
-                    "Across 14 countries,",
-                    "one promise of quality"
+                    "BUILDING",
+                    "WORKS"
                 ],
-                "desc": "Wherever we make it, the HANGYEOL standard stays the same."
+                "desc": "We have contributed to the nation's industry with advanced construction techniques and flawless quality."
             },
             {
-                "eyebrow": "SUSTAINABILITY",
+                "eyebrow": "Hanshin Engineering's Housing Business",
                 "title": [
-                    "Choosing the right path,",
-                    "building a better future"
+                    "HOUSING",
+                    "WORKS"
                 ],
-                "desc": "Putting the environment and safety first is the HANGYEOL way."
+                "desc": "Built on the reputation of Sinbanpo Town, we have constructed apartments for approximately 301,000 households."
             }
         ]
     },
     "about": {
-        "title": "A standard in manufacturing and technology since 1998",
-        "button": "Our History →",
+        "title": "Hanshin Engineering, Since 1950",
+        "button": "View History →",
         "desc": [
-            "Starting with automotive parts machining, HANGYEOL has grown into materials, mobility, energy and digital businesses.",
-            "No matter how much we grow, our first principle stays the same: the promised quality, on the promised date."
+            "Hanshin Engineering Co., Ltd. began with housing construction in 1950 and has grown into one of Korea's leading general contractors through its building, civil engineering, electrical, and plant businesses.",
+            "Since 1970, we have also taken the lead in enhancing national prestige through overseas projects, and we promise to deliver cutting-edge construction methods and the highest quality."
         ],
         "stats": [
             {
-                "num": 28,
-                "unit": "yrs",
-                "label": "In business"
+                "num": 76,
+                "unit": " yrs",
+                "label": "Years in Business"
             },
             {
-                "num": 1200,
+                "num": 922,
                 "unit": "",
                 "label": "Employees"
             },
             {
-                "num": 14,
+                "num": 5,
                 "unit": "",
-                "label": "Countries"
+                "label": "Global Bases"
             },
             {
-                "num": 340,
-                "unit": "B KRW",
-                "label": "Annual revenue"
+                "num": 1,
+                "unit": " trillion KRW",
+                "label": "Annual Revenue"
             }
         ]
     },
     "business": {
         "title": "Our Business",
-        "link": "View key projects",
+        "link": "View Key Projects",
         "items": [
             {
-                "name": "Materials",
-                "desc": "We compound our own rubber and plastic materials to set the base quality of every part."
+                "name": "Building",
+                "desc": "We create high-quality buildings and lead the architectural culture of the future."
             },
             {
-                "name": "Components",
-                "desc": "We supply automotive sealing and anti-vibration parts to carmakers at home and abroad."
+                "name": "Civil Engineering",
+                "desc": "Hanshin has contributed to national industry with advanced construction techniques and flawless quality!"
             },
             {
-                "name": "General Trading",
-                "desc": "Our network across 14 countries reliably connects raw materials and finished goods."
+                "name": "Overseas",
+                "desc": "Starting in 1978, we have been expanding into the Middle East, China, Vietnam, and beyond."
             },
             {
-                "name": "Sports Fashion",
-                "desc": "We work with global brands on footwear and apparel, from planning to production."
+                "name": "Housing",
+                "desc": "Built on the reputation of Sinbanpo Town, we have constructed apartments for approximately 301,000 households."
             },
             {
-                "name": "Chemical",
-                "desc": "We prepare for the next industry with eco-friendly materials and fine chemicals."
+                "name": "Electrical",
+                "desc": "With our own technology, we built Korea's first 765kV T/L. Hanshin will be the driving force of industrial development through relentless technology."
             }
         ]
     },
     "sustain": {
-        "title": "The right path over the easy one: our pursuit of a better future continues",
+        "title": "All of our employees are working sincerely, with one heart and one mind.",
         "items": [
-            "Social Contribution",
-            "Environment",
-            "Health & Safety",
-            "Ethics",
-            "Shared Growth",
-            "Talent Development"
+            "ESG Management",
+            "Environmental Management",
+            "Safety & Health Management",
+            "Shared Growth Management"
         ],
         "goTo": "Go to slide {{num}}"
     },
     "projects": {
         "title": "Key Projects",
-        "link": "View key projects",
-        "button": "Learn more →",
+        "link": "View Key Projects",
+        "button": "Learn More →",
         "items": [
             {
-                "name": "North America Plant 2",
-                "meta": "Overseas · 2026",
-                "title": "Faster, closer to our customers",
-                "desc": "Our second production base for the North American market. Local production cut lead times in half."
+                "name": "Pohang Haksan Park Construction",
+                "meta": "Domestic · 2026",
+                "title": "Creating a green space where nature and relaxation coexist in the city",
+                "desc": "We expand eco-friendly landscaping and leisure facilities to provide a pleasant urban environment."
             },
             {
-                "name": "Smart Factory Transition",
-                "meta": "Korea · 2025",
-                "title": "A factory run on data",
-                "desc": "Real-time monitoring on every line at Changwon Plant 1 cut the defect rate by 30%."
+                "name": "Champasak-Salavan Water Supply Project",
+                "meta": "Overseas · 2026",
+                "title": "Building a safe drinking water supply network in southern Laos",
+                "desc": "By improving basic sanitation infrastructure, we support better quality of life for residents and regional development."
             }
         ]
     },
     "recruit": {
-        "title": "We're looking for people and partners to grow with",
-        "desc": "Find job openings and business inquiries right below.",
+        "title": "We're looking for talent and partners to grow with us",
+        "desc": "Check job openings and business partnership inquiries directly below.",
         "careers": "Careers →",
-        "contact": "Business Inquiry →"
+        "contact": "Business Inquiries →"
     },
     "news": {
-        "title": "Newsroom",
-        "link": "View all",
+        "title": "Media Center",
+        "link": "View All",
         "types": {
-            "press": "Press Release",
-            "video": "Videos",
-            "magazine": "Magazine"
+            "press": "Press Releases",
+            "video": "Promotional Videos",
+            "awards": "Awards",
+            "pr-material": "PR Materials",
+            "culstruction": "Culstruction"
         }
     },
     "footer": {
         "menus": [
-            "About",
+            "About Us",
             "Business",
-            "History",
-            "Sustainability",
+            "ESG Management",
             "Projects",
-            "Newsroom",
-            "Contact"
+            "Contact & Careers",
+            "Media Center"
         ],
         "familySites": [
-            "HANGYEOL Materials",
-            "HANGYEOL Mobility",
-            "HANGYEOL Energy",
-            "HANGYEOL Digital"
+            "Family Site",
+            "Hanshin The Hue",
+            "Electronic Procurement System"
         ],
-        "address": "12F HANGYEOL Tower, 00 Sejong-daero, Jung-gu, Seoul · CEO Kim Hangyeol · Business Reg. No. 000-00-00000",
+        "address": "82 Deokpyeong-ro, Baegam-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do, Korea (17172)",
+        "number": "T. +82-31-334-5344",
         "privacy": "Privacy Policy",
         "terms": "Terms of Use",
-        "copy": "© 2026 HANGYEOL. All rights reserved. (Fictional company for class)"
+        "copy": "Copyright © 2013 Hanshin Engineering",
+        "picture": "Photo Credits",
+        "source": "hero-1~3, business-1~5, sustain-1~3, recruit-bg, news-1, 3~5 : https://www.hanshinc.com/ projects-1~2: http://unsplash.com/ news2: https://www.mediapen.com/news/view/1050665"
     }
 }
