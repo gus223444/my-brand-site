@@ -79,7 +79,8 @@ body {
 .logo .mark span+span {
   background: var(--point);
 }
-.header{
+
+.header {
   position: fixed;
   top: 0;
   left: 0;
@@ -87,16 +88,25 @@ body {
   z-index: 10;
   background: transparent;
 }
+
 .header .inner {
   display: flex;
   max-width: var(--header-inner);
   justify-content: space-between;
   align-items: center;
   height: 110px;
+
 }
+
 .gnb {
   display: flex;
-  gap: 48px;
+  gap: 48px
+}
+
+.header .lang {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .header .lang button {
