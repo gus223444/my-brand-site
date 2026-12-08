@@ -1,6 +1,7 @@
 import React from 'react'
 import Logo from '../common/Logo'
 import { useTranslation } from 'react-i18next'
+import './Header.css'
 const menuIds = ['about', 'business', 'sustain', 'projects', 'contact', 'news']
 
 const Header = () => {
