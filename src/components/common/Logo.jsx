@@ -1,15 +1,16 @@
 import React from 'react'
 import './Logo.css'
 
-
 const Logo = () => {
-  return (
-    <a href='#' className='logo'>
-      <span className='mark' aria-hidden="true">
-        <img src="/images/Logo-gray.svg" alt="Logo" />
-      </span>
-    </a>
-  )
+    return (
+      <div className='logo'>
+        <a href='#' >
+          한신공영(주)
+            {/* <span className='mark' aria-hidden="true">
+            </span> */}
+        </a>
+        </div>
+    )
 }
 
 export default Logo

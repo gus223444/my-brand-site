@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import './Hero.css'
 
-const images = ['/images/hero1.jpg', '/images/hero2.jpg', '/images/hero3.jpg']
+const images = ['/images/hero/hero1.jpg', '/images/hero/hero2.jpg', '/images/hero/hero3.jpg']
 const DELAY = 5000
 
 const Hero = () => {
