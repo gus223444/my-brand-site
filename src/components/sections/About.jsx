@@ -47,6 +47,7 @@ const About = () => {
             <div className="inner">
                 <div className="top">
                     <div>
+                        <span className='block'/>
                         <SectionTitle
                             eyebrow="ABOUT US"
                             title={t('about.title')}
@@ -64,7 +65,7 @@ const About = () => {
                         <li key={item.label} className='reveal' style={{ '--delay': `${index * GAP}ms` }}>
                             <CountUp end={item.num} start={inView} delay={index * GAP} />
                             <span>{item.unit}</span>
-                            <span>{item.label}</span>
+                            <span className='item-label'>{item.label}</span>
                         </li>
                     ))}
                 </ul>
