@@ -23,7 +23,7 @@ background: #fff;
 background: var(--point);
 } */
 .logo {
-    background-image: url(/public/images/logos/white-logo.jpg);
+    background-image: url(/public/images/logos/gray-logo.jpg);
     background-repeat: no-repeat;
     background-size:contain;
     background-position: center;

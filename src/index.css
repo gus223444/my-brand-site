@@ -116,6 +116,7 @@ html.lang-fade .footer {
   border-radius: 56px;
   color: inherit;
   transition: color 0.4s, border-color 0.4s;
+  margin-top: 50px;
 }
 /* 퍼지는 원 : 처음엔 크기 0 */
 .btn::before {

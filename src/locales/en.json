@@ -20,10 +20,9 @@
             {
                 "eyebrow": "VISION 2030",
                 "title": [
-                    "A world-class construction company",
-                    "of flawless quality"
+                    "A world-class construction","company of flawless quality"
                 ],
-                "desc": "From start to finish, Hanshin Engineering builds on solid fundamentals."
+                "desc":[ "From start to finish, Hanshin Engineering builds on solid fundamentals."]
             },
             {
                 "eyebrow": "Hanshin Engineering's Building Business",
@@ -31,7 +30,7 @@
                     "BUILDING",
                     "WORKS"
                 ],
-                "desc": "We have contributed to the nation's industry with advanced construction techniques and flawless quality."
+                "desc": ["We have contributed to the nation's industry with"," advanced construction techniques and flawless quality."]
             },
             {
                 "eyebrow": "Hanshin Engineering's Housing Business",
@@ -39,7 +38,7 @@
                     "HOUSING",
                     "WORKS"
                 ],
-                "desc": "Built on the reputation of Sinbanpo Town, we have constructed apartments for approximately 301,000 households."
+                "desc":[ "Built on the reputation of Sinbanpo Town, we have ","constructed apartments for approximately 301,000 households."]
             }
         ]
     },
