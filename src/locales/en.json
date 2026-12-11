@@ -78,7 +78,7 @@
         "items": [
             {
                 "name": "Building",
-                "desc": "We create high-quality buildings and lead the architectural culture of the future."
+                "desc": ["We create high-quality buildings and"," lead the architectural culture of the future."]
             },
             {
                 "name": "Civil Engineering",
@@ -94,7 +94,7 @@
             },
             {
                 "name": "Electrical",
-                "desc": "With our own technology, we built Korea's first 765kV T/L. Hanshin will be the driving force of industrial development through relentless technology."
+                "desc": "With our own technology, we built Korea's first 765kV T/L."
             }
         ]
     },

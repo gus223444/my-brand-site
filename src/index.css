@@ -154,3 +154,18 @@ html.lang-fade .footer {
   color: #111;
   border-color: #fff;
 }
+.btnsm{
+  border: none;
+  font-size: 16px;
+  border-bottom: 1px solid #111;
+  border-radius: 0;
+  padding: 5px 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btnsm:hover{
+  color: inherit;
+}
+.btnsm::before{
+  display: none;
+}

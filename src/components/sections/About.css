@@ -1,3 +1,6 @@
+.about{
+    background-color: #fff;
+}
 .about .top {
     display: flex;
     justify-content: space-between;
