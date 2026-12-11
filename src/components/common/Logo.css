@@ -17,19 +17,31 @@ gap: 4px;
 width: 9px;
 height: 22px;
 background: #fff;
+
 }
 
 .logo .mark span+span {
 background: var(--point);
 } */
+
 .logo {
     background-image: url(/public/images/logos/white-logo.jpg);
     background-repeat: no-repeat;
-    background-size:contain;
+    background-size: contain;
     background-position: center;
     font-size: 50px;
     height: 50px;
+    transition: background-color .6s ease-in-out
 }
-.logo a{
+
+.logo a {   
     opacity: 0;
 }
+.header.scrolled .logo {
+    background-image: url(/public/images/logos/gray-logo.jpg);
+    transform: scale(.85);
+
+}
+.header.scrolled .logo a{
+    opacity: 0;
+}   

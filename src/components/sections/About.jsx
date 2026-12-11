@@ -40,6 +40,7 @@ const About = () => {
 
     const desc = t('about.desc', { returnObjects: true })
     const stats = t('about.stats', { returnObjects: true })
+    const title = t('about.title', { returnObjects: true })
 
     const [statsRef, inView] = useInView(0.5)
     return (
@@ -50,7 +51,7 @@ const About = () => {
                         <span className='block'/>
                         <SectionTitle
                             eyebrow="ABOUT US"
-                            title={t('about.title')}
+                            title={title}
                             linkText={t('about.button')}
                         />
                     </div>

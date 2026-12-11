@@ -74,7 +74,7 @@
     },
     "business": {
         "title": "Our Business",
-        "link": "View Key Projects",
+        "link": "View Key Projects →",
         "items": [
             {
                 "name": "Building",
@@ -110,7 +110,7 @@
     },
     "projects": {
         "title": "Key Projects",
-        "link": "View Key Projects",
+        "link": "View Key Projects →",
         "button": "Learn More →",
         "items": [
             {
@@ -135,7 +135,7 @@
     },
     "news": {
         "title": "Media Center",
-        "link": "View All",
+        "link": "View All →",
         "types": {
             "press": "Press Releases",
             "video": "Promotional Videos",
