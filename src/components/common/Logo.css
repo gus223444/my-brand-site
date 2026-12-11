@@ -34,14 +34,16 @@ background: var(--point);
     transition: background-color .6s ease-in-out
 }
 
-.logo a {   
+.logo a {
     opacity: 0;
 }
+
 .header.scrolled .logo {
     background-image: url(/public/images/logos/gray-logo.jpg);
     transform: scale(.85);
 
 }
-.header.scrolled .logo a{
+
+.header.scrolled .logo a {
     opacity: 0;
-}   
+}

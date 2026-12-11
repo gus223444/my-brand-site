@@ -20,49 +20,63 @@
             {
                 "eyebrow": "VISION 2030",
                 "title": [
-                    "A world-class construction","company of flawless quality"
+                    "A Leading Construction ",
+                    "Company of Flawless Quality"
                 ],
-                "desc":[ "From start to finish, Hanshin Engineering builds on solid fundamentals."]
+                "desc": [
+                    "From start to finish, Hanshin builds a solid foundation."
+                ]
             },
             {
-                "eyebrow": "Hanshin Engineering's Building Business",
+                "eyebrow": "Hanshin's Building Business",
                 "title": [
                     "BUILDING",
                     "WORKS"
                 ],
-                "desc": ["We have contributed to the nation's industry with"," advanced construction techniques and flawless quality."]
+                "desc": [
+                    "We have contributed to industry with advanced ","construction methods and flawless quality."
+                ]
             },
             {
-                "eyebrow": "Hanshin Engineering's Housing Business",
+                "eyebrow": "Hanshin's Housing Business",
                 "title": [
                     "HOUSING",
                     "WORKS"
                 ],
-                "desc":[ "Built on the reputation of Sinbanpo Town, we have ","constructed apartments for approximately 301,000 households."]
+                "desc": [
+                    "Built on the reputation of the Sinbanpo town, we have"," constructed apartments for about 301,000 households."
+                ]
             }
         ]
     },
     "about": {
-        "title": "Hanshin Engineering, Since 1950",
+        "title": [
+            "Hanshin Engineering,",
+            " Since 1950"
+        ],
         "button": "View History →",
         "desc": [
-            "Hanshin Engineering Co., Ltd. began with housing construction in 1950 ","and has grown into one of Korea's leading general contractors through "," its building, civil engineering, electrical, and plant businesses.",
-            "Since 1970, we have also taken the lead in enhancing national prestige ","through overseas projects, and we promise to deliver cutting-edge"," construction methods and the highest quality."
+            "Hanshin Engineering Co., Ltd. began with housing construction in 1950 ",
+            "and has grown into one of Korea's leading general contractors through ",
+            " its building, civil engineering, electrical, and plant businesses.",
+            "Since 1970, we have also taken the lead in enhancing national prestige ",
+            "through overseas projects, and we promise to deliver cutting-edge",
+            " construction methods and the highest quality."
         ],
         "stats": [
             {
                 "num": 76,
-                "unit": " yrs",
-                "label": "Years in Business"
+                "unit": " years",
+                "label": "In Business"
             },
             {
                 "num": 922,
-                "unit": "",
+                "unit": " people",
                 "label": "Employees"
             },
             {
                 "num": 5,
-                "unit": "",
+                "unit": " countries",
                 "label": "Global Bases"
             },
             {
@@ -78,28 +92,28 @@
         "items": [
             {
                 "name": "Building",
-                "desc": ["We create high-quality buildings and"," lead the architectural culture of the future."]
+                "desc": "We lead the future of architectural culture with advanced systems."
             },
             {
                 "name": "Civil Engineering",
-                "desc": "Hanshin has contributed to national industry with advanced construction techniques and flawless quality!"
+                "desc": "Hanshin has contributed to industry with flawless quality!"
             },
             {
                 "name": "Overseas",
-                "desc": "Starting in 1978, we have been expanding into the Middle East, China, Vietnam, and beyond."
+                "desc": "We are expanding into the Middle East, China, Vietnam, and beyond."
             },
             {
                 "name": "Housing",
-                "desc": "Built on the reputation of Sinbanpo Town, we have constructed apartments for approximately 301,000 households."
+                "desc": "We have built apartments for about 301,000 households."
             },
             {
                 "name": "Electrical",
-                "desc": "With our own technology, we built Korea's first 765kV T/L."
+                "desc": "Hanshin will be a driving force for industrial development."
             }
         ]
     },
     "sustain": {
-        "title": "All of our employees are working sincerely, with one heart and one mind.",
+        "title": "All of our employees are striving sincerely, united in heart and purpose.",
         "items": [
             "ESG Management",
             "Environmental Management",
@@ -117,18 +131,18 @@
                 "name": "Pohang Haksan Park Construction",
                 "meta": "Domestic · 2026",
                 "title": "Creating a green space where nature and relaxation coexist in the city",
-                "desc": "We expand eco-friendly landscaping and leisure facilities to provide a pleasant urban environment."
+                "desc": "We provide a pleasant urban environment by expanding eco-friendly landscaping and leisure facilities."
             },
             {
-                "name": "Champasak-Salavan Water Supply Project",
+                "name": "Champasak–Saravane Water Supply Project",
                 "meta": "Overseas · 2026",
                 "title": "Building a safe drinking water supply network in southern Laos",
-                "desc": "By improving basic sanitation infrastructure, we support better quality of life for residents and regional development."
+                "desc": "By improving basic sanitation infrastructure, we support a better quality of life for residents and regional development."
             }
         ]
     },
     "recruit": {
-        "title": "We're looking for talent and partners to grow with us",
+        "title": "We are looking for talent and partners to grow with us",
         "desc": "Check job openings and business partnership inquiries directly below.",
         "careers": "Careers →",
         "contact": "Business Inquiries →"
@@ -156,7 +170,7 @@
         "familySites": [
             "Family Site",
             "Hanshin The Hue",
-            "Electronic Procurement System"
+            "E-Procurement System"
         ],
         "address": "82 Deokpyeong-ro, Baegam-myeon, Cheoin-gu, Yongin-si, Gyeonggi-do, Korea (17172)",
         "number": "T. +82-31-334-5344",

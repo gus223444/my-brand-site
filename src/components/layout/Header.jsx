@@ -63,14 +63,17 @@ const Header = () => {
                     </ul>
                 </nav>
                 <div className="lang">
+                    <div className='kor'>
                     <button type='button'
                         className={i18n.language == 'ko' ? 'active' : ''}
                         onClick={() => changeLang('ko')}
-                    >KOR</button>
+                    >KOR</button></div>
+                    <div className='eng'>
                     <button type='button'
                         className={i18n.language == 'en' ? 'active' : ''}
                         onClick={() => changeLang('en')}
                     >ENG</button>
+                    </div>
                 </div>
             </div>
         </header>
