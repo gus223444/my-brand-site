@@ -21,7 +21,7 @@ const getOffset = (index, current) => {
     if (offset > n / 2) offset -= n
 
     return offset
-
+ 
 }
 
 
@@ -56,7 +56,7 @@ const Sustainability = () => {
     return (
         <section className='section sustain' id="sustain">
             <div className="inner">
-
+                <span className="block" />
                 <SectionTitle
                     eyebrow="Sustainability"
                     title={t('sustain.title', { returnObjects: true })}
