@@ -7,7 +7,7 @@ const slides = [
     { img: '/images/sustain/sustain-1.jpg' },
     { img: '/images/sustain/sustain-2.jpg' },
     { img: '/images/sustain/sustain-3.jpg' },
-    { img: '/images/sustain/sustain-4.jpg' },
+    { img: '/images/sustain/sustain-4.jpg' }
 ]
 
 const track = [...slides, ...slides]
