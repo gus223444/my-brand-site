@@ -5,7 +5,7 @@
 }
 
 body {
-  background-color: #c0c0c0;
+  background-color: #fff;
 }
 
 ul {
@@ -59,6 +59,7 @@ body {
   background: var(--gray-bg);
 }
 
+
 .header .gnb,
 main,
 .footer {
@@ -71,7 +72,11 @@ html.lang-fade .footer {
   opacity: 0;
 }
 
+.section p {
+  font-size: 18px;
+}
 
+/* in-view */
 .reveal {
   opacity: 0;
   transform: translateY(20px);
@@ -84,24 +89,46 @@ html.lang-fade .footer {
   transform: translateY(0);
 
 }
+
 /* 섹션 제목 (SectionTitle 컴포넌트) */
 .section-title {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
   margin-bottom: 60px;
+  position: relative;
 }
 
 .section-title .eyebrow {
+  position: relative;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 3px;
-  color: #004D9F;
+  color: #555;
+}
+
+.section-title .eyebrow::after {
+  display: block;
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 26px;
+  background-color: var(--point);
+  left: -30px;
+  top: 0;
 }
 
 .section-title h2 {
   font-size: 48px;
+  margin: 17px 0 50px;
 }
+
+.section-title h2 span {
+  display: block;
+
+}
+
+/* btn */
 .btn {
   position: relative;
   isolation: isolate;
@@ -117,8 +144,8 @@ html.lang-fade .footer {
   border-radius: 56px;
   color: inherit;
   transition: color 0.4s, border-color 0.4s;
-  margin-top: 50px;
 }
+
 /* 퍼지는 원 : 처음엔 크기 0 */
 .btn::before {
   content: '';
@@ -146,15 +173,28 @@ html.lang-fade .footer {
 }
 
 /* 어두운 배경용 : 흰 테두리 → 흰 원, 글자는 검정 */
-.btn.white::before {
-  background: #fff;
-}
-
-.btn.white:hover {
+.btnwhite {
+  background: transparent;
   color: #111;
   border-color: #fff;
 }
-.btnsm{
+
+.btnwhite:before {
+  background: #fff;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.btnwhite:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
+.btnwhite:hover::before {
+  transform: translate(-50%, -50%) scale(0);
+
+}
+
+.btn.sm {
   border: none;
   font-size: 16px;
   border-bottom: 1px solid #111;
@@ -163,9 +203,21 @@ html.lang-fade .footer {
   font-weight: bold;
   cursor: pointer;
 }
-.btnsm:hover{
-  color: inherit;
+
+.btn.sm:hover {
+  color: inherit
 }
-.btnsm::before{
+
+.btn.sm::before {
   display: none;
+}
+
+.btnline:hover {
+  color: #111
+}
+
+.btnline::before,
+.btnline:hover::before {
+  background-color: #fff;
+
 }

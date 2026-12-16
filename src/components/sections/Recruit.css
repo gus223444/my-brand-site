@@ -1,9 +1,8 @@
 .recruit {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(/images/cta-bg.svg) center / cover;
+    background: url(/public/images/recruit/recruit-1.jpg);
     color: #fff;
     text-align: center;
     height: 460px;
-
 }
 
 .recruit h2 {
