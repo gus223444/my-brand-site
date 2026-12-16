@@ -5,7 +5,8 @@ import './Recruit.css'
 const Recruit = () => {
     const { t } = useTranslation()
     return (
-        <section className='section recruit' id='recruit'>
+        <section className='section recruit' id='recruit' >
+            <section className='in'/>
             <div className="inner">
                 <h2>{t('recruit.title')}</h2>
                 <p>{t('recruit.desc')}</p>

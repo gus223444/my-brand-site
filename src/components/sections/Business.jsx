@@ -17,7 +17,6 @@ const Business = () => {
     return (
         <section className='section gray business' id='business'>
             <div className="inner">
-                <span className="block"  />
                 <SectionTitle
                     eyebrow="BUSINESS"
                     title={t('business.title')}

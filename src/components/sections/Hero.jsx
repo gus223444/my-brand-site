@@ -1,18 +1,16 @@
 import React, { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import './Hero.css'
-
 const images = ['/images/hero/hero-1.jpg', '/images/hero/hero-2.jpg', '/images/hero/hero-3.jpg']
+import useLoopSlider from '../../hooks/useLoopSlider'
 const DELAY = 5000
 
 const Hero = () => {
     const { t } = useTranslation()
     const slides = t('hero.slides', { returnObjects: true })
-    const [current, setCurrent] = useState(0)
-    const [isPlaying, setIsPlaying] = useState(true)
+    const { current, goNext, goPrev } = useLoopSlider(slides.length)
 
-    const goNext = () => setCurrent((prev) => (prev + 1) % slides.length)
-    const goPrev = () => setCurrent((prev) => ((prev - 1 + slides.length)) % slides.length)
+    const [isPlaying, setIsPlaying] = useState(true)
 
 
     useEffect(() => {
@@ -41,9 +39,7 @@ const Hero = () => {
                         <br />
                         {slide.title[1]}
                     </h1>
-                    <p>{slide.desc[0]}
-                        <br />
-                        {slide.desc[1]}</p>
+                    <p>{slide.desc}</p>
                 </div>
                 <div className="controls">
                     <p className="count">

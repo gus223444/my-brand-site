@@ -48,7 +48,6 @@ const About = () => {
             <div className="inner">
                 <div className="top">
                     <div>
-                        <span className='block' />
                         <SectionTitle
                             eyebrow="ABOUT US"
                             title={title}

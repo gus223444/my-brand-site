@@ -56,7 +56,6 @@ const Sustainability = () => {
     return (
         <section className='section sustain' id="sustain">
             <div className="inner">
-                <span className="block" />
                 <SectionTitle
                     eyebrow="Sustainability"
                     title={t('sustain.title', { returnObjects: true })}
