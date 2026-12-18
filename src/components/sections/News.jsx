@@ -50,11 +50,11 @@ const News = () => {
                             )
                         })}
                     </ul>
-                    <div className="arrows">
-                        <button type="button" onClick={goPrev} aria-label={t('common.prev')}>←</button>
-                        <button type="button" onClick={goNext} aria-label={t('common.next')}>→</button>
-                    </div>
                 </div>
+                    <div className="arrows">
+                        <button type="button" className='news-btn' onClick={goPrev} aria-label={t('common.prev')}>←</button>
+                        <button type="button" className='news-btn' onClick={goNext} aria-label={t('common.next')}>→</button>
+                    </div>
             </div>
         </section>
     )

@@ -158,37 +158,37 @@ html.lang-fade .footer {
   aspect-ratio: 1;
   /* 버튼 폭의 2.5배 정사각형 → 둥글게 */
   border-radius: 50%;
-  background: #111;
+  background: #004D9F;
   transform: translate(-50%, -50%) scale(0);
   transition: transform 0.5s ease;
 }
 
 .btn:hover {
   color: #fff;
-  border-color: #111;
 }
 
 .btn:hover::before {
   transform: translate(-50%, -50%) scale(1);
 }
 
+
 /* 어두운 배경용 : 흰 테두리 → 흰 원, 글자는 검정 */
 .btn.white {
   background: transparent;
-  background-color: #000;
-  color: #111;
-  border-color: #000;
+  background-color: #004D9F;
+  color: #fff;
+  border-color: rgb(95, 95, 95);
 }
 
 .btn.white:before {
-  background: #fff;
+  background: #6EB43F;
   transform: translate(-50%, -50%) scale(1);
 }
 
 .btn.white:hover {
   color: #fff;
-  background-color: #000;
-  border-color: #fff;
+  background-color: #004D9F;
+  border-color: rgb(95, 95, 95);
 }
 
 .btn.white:hover::before {
@@ -199,11 +199,11 @@ html.lang-fade .footer {
 .btn.sm {
   border: none;
   font-size: 16px;
-  border-bottom: 1px solid #111;
   border-radius: 0;
   padding: 5px 10px;
   font-weight: bold;
   cursor: pointer;
+  border-bottom: 1px solid #111;
 }
 
 .btn.sm:hover {
@@ -213,25 +213,25 @@ html.lang-fade .footer {
 .btn.sm::before {
   display: none;
 }
+
 .btn.line {
   background: transparent;
-  background-color: #fff;
+  background-color: #6EB43F;
   color: #fff;
-  border-color: #fff;
+  border-color: rgb(95, 95, 95);
 }
 
 .btn.line:before {
-  background: #000;
+  background: #004D9F;
   transform: translate(-50%, -50%) scale(1);
 }
 
 .btn.line:hover {
-  color: #000;
-  background-color: #fff;
-  border-color: #000;
+  color: #fff;
+  background-color: #6EB43F;
+  border-color: rgb(95, 95, 95);
 }
 
 .btn.line:hover::before {
   transform: translate(-50%, -50%) scale(0);
-
 }
