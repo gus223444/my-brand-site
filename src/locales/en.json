@@ -34,7 +34,8 @@
                     "WORKS"
                 ],
                 "desc": [
-                    "We have contributed to industry with advanced ","construction methods and flawless quality."
+                    "We have contributed to industry with advanced ",
+                    "construction methods and flawless quality."
                 ]
             },
             {
@@ -44,7 +45,8 @@
                     "WORKS"
                 ],
                 "desc": [
-                    "Built on the reputation of the Sinbanpo town, we have"," constructed apartments for about 301,000 households."
+                    "Built on the reputation of the Sinbanpo town, we have",
+                    " constructed apartments for about 301,000 households."
                 ]
             }
         ]
@@ -113,7 +115,10 @@
         ]
     },
     "sustain": {
-        "title": "All of our employees are striving sincerely, united in heart and purpose.",
+        "title": [
+            "All of our employees are striving ",
+            "sincerely, united in heart and purpose."
+        ],
         "items": [
             "ESG Management",
             "Environmental Management",
@@ -131,13 +136,19 @@
                 "name": "Pohang Haksan Park Construction",
                 "meta": "Domestic · 2026",
                 "title": "Creating a green space where nature and relaxation coexist in the city",
-                "desc": "We provide a pleasant urban environment by expanding eco-friendly landscaping and leisure facilities."
+                "desc": [
+                    "We provide a pleasant urban environment by expanding",
+                    " eco-friendly landscaping and leisure facilities."
+                ]
             },
             {
                 "name": "Champasak–Saravane Water Supply Project",
                 "meta": "Overseas · 2026",
                 "title": "Building a safe drinking water supply network in southern Laos",
-                "desc": "By improving basic sanitation infrastructure, we support a better quality of life for residents and regional development."
+                "desc": [
+                    "By improving basic sanitation infrastructure, we support a better ",
+                    "quality of life for residents and regional development."
+                ]
             }
         ]
     },

@@ -25,7 +25,7 @@ background: var(--point);
 } */
 
 .logo {
-    background-image: url(/public/images/logos/white-logo-eng.jpg);
+    background-image: url(/public/images/logos/white-logo.jpg);
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center;
@@ -39,7 +39,7 @@ background: var(--point);
 }
 
 .header.scrolled .logo {
-    background-image: url(/public/images/logos/gray-logo-eng.jpg);
+    background-image: url(/public/images/logos/gray-logo.jpg);
     transform: scale(.85);
 
 }
