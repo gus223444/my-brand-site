@@ -34,7 +34,9 @@ const Business = () => {
                                 <p>{item.en}</p>
                                 <h3>{texts[index].name}</h3>
                                 <p className="desc">
-                                    {texts[index].desc}
+                                    {texts[index].desc[0]}
+                                    <br/>
+                                    {texts[index].desc[1]}
                                 </p>
                             </div>
                         </li>

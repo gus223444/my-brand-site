@@ -27,8 +27,20 @@ const Projects = () => {
                             <p>{item.name} <small>{item.meta}</small></p>
                         </div>
                         <div className="desc">
-                            <h3>{item.title}</h3>
-                            <p>{item.desc}</p>
+                            <h3>
+                                {item.title[0]}
+                                <br />
+                                {item.title[1]}
+                                <br />
+                                {item.title[2]}
+                            </h3>
+                            <p>
+                                {item.desc[0]}
+                                <br/>
+                                {item.desc[1]}
+                                <br/>
+                                {item.desc[2]}
+                            </p>
                             <Button>{t('projects.button')}</Button>
                         </div>
 

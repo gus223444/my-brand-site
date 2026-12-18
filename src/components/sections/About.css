@@ -29,3 +29,7 @@
 .item-label{
     display: flex;
 }
+
+.about .desc p{
+margin-top: 20px;
+}

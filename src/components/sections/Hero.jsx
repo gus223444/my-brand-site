@@ -39,7 +39,11 @@ const Hero = () => {
                         <br />
                         {slide.title[1]}
                     </h1>
-                    <p>{slide.desc}</p>
+                    <p>
+                        {slide.desc[0]}
+                        <br />
+                        {slide.desc[1]}
+                    </p>
                 </div>
                 <div className="controls">
                     <p className="count">

@@ -94,23 +94,23 @@
         "items": [
             {
                 "name": "Building",
-                "desc": "We lead the future of architectural culture with advanced systems."
+                "desc": ["We lead the future of architectural ","culture with advanced systems."]
             },
             {
                 "name": "Civil Engineering",
-                "desc": "Hanshin has contributed to industry with flawless quality!"
+                "desc": ["Hanshin has contributed to industry"," with flawless quality!"]
             },
             {
                 "name": "Overseas",
-                "desc": "We are expanding into the Middle East, China, Vietnam, and beyond."
+                "desc": ["We are expanding into the Middle ","East, China, Vietnam, and beyond."]
             },
             {
                 "name": "Housing",
-                "desc": "We have built apartments for about 301,000 households."
+                "desc": ["We have built apartments for ","about 301,000 households."]
             },
             {
                 "name": "Electrical",
-                "desc": "Hanshin will be a driving force for industrial development."
+                "desc": ["Hanshin will be a driving force ","for industrial development."]
             }
         ]
     },
@@ -135,19 +135,28 @@
             {
                 "name": "Pohang Haksan Park Construction",
                 "meta": "Domestic · 2026",
-                "title": "Creating a green space where nature and relaxation coexist in the city",
+                "title": [
+                    "Creating a green space ",
+                    "where nature and relaxation",
+                    " coexist in the city"
+                ],
                 "desc": [
-                    "We provide a pleasant urban environment by expanding",
-                    " eco-friendly landscaping and leisure facilities."
+                    "We provide a pleasant urban environment by ",
+                    "expanding eco-friendly landscaping and leisure facilities."
                 ]
             },
             {
                 "name": "Champasak–Saravane Water Supply Project",
                 "meta": "Overseas · 2026",
-                "title": "Building a safe drinking water supply network in southern Laos",
+                "title": [
+                    "Building a safe drinking ",
+                    "water supply network ",
+                    "in southern Laos"
+                ],
                 "desc": [
-                    "By improving basic sanitation infrastructure, we support a better ",
-                    "quality of life for residents and regional development."
+                    "By improving basic sanitation infrastructure, ",
+                    "we support a betterquality of life for residents ",
+                    "and regional development."
                 ]
             }
         ]
