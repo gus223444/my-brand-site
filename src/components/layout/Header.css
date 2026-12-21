@@ -120,10 +120,12 @@
 .header.scrolled .gnb li a::before,
 .header.scrolled .gnb li:hover a::before,
 .header.scrolled .gnb li.active a::before {
-
-    background-color: var(--point);
+    background-color: #6EB43F;
 }
 
+.header.scrolled .gnb li a:hover {
+    color: #004DA0;
+}
 
 .header.scrolled .inner {
     height: 70px;
