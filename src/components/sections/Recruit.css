@@ -1,7 +1,7 @@
 .recruit {
-    background-image: url(/public/images/recruit/recruit-1.jpg);
-    color: #000;
-    text-align: center ;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(/public/images/recruit/recruit-1.jpg) center;
+    color: #fff;
+    text-align: center;
     height: 460px;
 }
 

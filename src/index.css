@@ -175,7 +175,6 @@ html.lang-fade .footer {
 /* 어두운 배경용 : 흰 테두리 → 흰 원, 글자는 검정 */
 .btn.white {
   background: transparent;
-  background-color: #004D9F;
   color: #fff;
   border-color: rgb(95, 95, 95);
 }
@@ -187,8 +186,7 @@ html.lang-fade .footer {
 
 .btn.white:hover {
   color: #fff;
-  background-color: #004D9F;
-  border-color: rgb(95, 95, 95);
+  border-color: #fff;
 }
 
 .btn.white:hover::before {
@@ -214,24 +212,12 @@ html.lang-fade .footer {
   display: none;
 }
 
-.btn.line {
-  background: transparent;
-  background-color: #6EB43F;
-  color: #fff;
-  border-color: rgb(95, 95, 95);
-}
-
-.btn.line:before {
-  background: #004D9F;
-  transform: translate(-50%, -50%) scale(1);
-}
-
 .btn.line:hover {
   color: #fff;
-  background-color: #6EB43F;
-  border-color: rgb(95, 95, 95);
+    border-color: rgb(95, 95, 95);
 }
 
+.btn.line::before,
 .btn.line:hover::before {
-  transform: translate(-50%, -50%) scale(0);
+  background-color: #004D9F;
 }
