@@ -1,35 +1,9 @@
-/* .logo {
-display: inline-flex;
-align-items: center;
-gap: 12px;
-font-size: 22px;
-font-weight: 700;
-line-height: 1;
-color: #fff;
-}
-
-.logo .mark {
-display: flex;
-gap: 4px;
-}
-
-.logo .mark span {
-width: 9px;
-height: 22px;
-background: #fff;
-
-}
-
-.logo .mark span+span {
-background: var(--point);
-} */
-
 .logo {
-    background-image: url(/public/images/logos/white-logo-eng.jpg);
+    background-image: url(/public/images/logos/white-logo-eng.svg);
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center;
-    font-size: 50px;
+    font-size: 35px;
     height: 50px;
     transition: background-color .6s ease-in-out
 }
@@ -39,7 +13,7 @@ background: var(--point);
 }
 
 .header.scrolled .logo {
-    background-image: url(/public/images/logos/gray-logo-eng.jpg);
+    background-image: url(/public/images/logos/gray-logo-eng.svg);
     transform: scale(.85);
 
 }

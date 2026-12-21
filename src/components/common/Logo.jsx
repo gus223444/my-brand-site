@@ -6,8 +6,6 @@ const Logo = () => {
       <div className='logo'>
         <a href='#' >
           한신공영(주)
-            {/* <span className='mark' aria-hidden="true">
-            </span> */}
         </a>
         </div>
     )

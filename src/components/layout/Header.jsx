@@ -6,6 +6,8 @@ const menuIds = ['about', 'business', 'sustain', 'projects', 'recruit', 'news']
 
 const Header = () => {
     const [isScrolled, setIsScrolled] = useState(false)
+    const [isOpen, setIsOpen] = useState(false)
+    const [activeId, setActiveId] = useState('')
     const headerRef = useRef(null)
 
     const { t, i18n } = useTranslation()
@@ -28,6 +30,32 @@ const Header = () => {
     }
 
     useEffect(() => {
+        if (!isOpen) return
+
+        const html = document.documentElement
+        html.classList.add('menu-open')
+
+        const onKeyDown = (e) => {
+            if (e.key === 'Escape') setIsOpen(false)
+        }
+        const onResize = () => {
+            if (window.innerWidth > 1024) setIsOpen(false)
+        }
+
+        window.addEventListener('keydown', onKeyDown)
+        window.addEventListener('resize', onResize)
+
+        return () => {
+            html.classList.remove('menu-open')
+            window.removeEventListener('keydown', onKeyDown)
+            window.removeEventListener('resize', onResize)
+
+        }
+
+    }, [isOpen])
+
+
+    useEffect(() => {
         const headerH = headerRef.current.offsetHeight
 
         // console.log(headerH);
@@ -39,44 +67,83 @@ const Header = () => {
         }
 
         onScroll()
-        window.addEventListener('scroll',onScroll)
+        window.addEventListener('scroll', onScroll)
 
-        return ()=> window.removeEventListener('scroll',onScroll)
+        return () => window.removeEventListener('scroll', onScroll)
 
     }, [])
 
+    const langButtons = (
+        <div className="lang">
+            <button type='button'
+                className={i18n.language == 'ko' ? 'active' : ''}
+                onClick={() => changeLang('ko')}
+            >KOR</button> <span>|</span>
+            <button type='button'
+                className={i18n.language == 'en' ? 'active' : ''}
+                onClick={() => changeLang('en')}
+            >ENG</button>
+        </div>
+    )
+
+    const closeMenu = () => setIsOpen(false)
     return (
-        <header  
-        className={isScrolled? 'header scrolled':'header'}
-        ref={headerRef}>
-            <div className="inner">
-                <h1>
-                    <Logo />
-                </h1>
-                <nav>
-                    <ul className="gnb">
-                        {menus.map((menu, index) => (
-                            <li key={index}>
-                                <a href={`#${menuIds[index]}`}>{menu}</a>
-                            </li>
-                        ))}
-                    </ul>
-                </nav>
-                <div className="lang">
-                    <div className='kor'>
-                    <button type='button'
-                        className={i18n.language == 'ko' ? 'active' : ''}
-                        onClick={() => changeLang('ko')}
-                    >KOR</button></div>
-                    <div className='eng'>
-                    <button type='button'
-                        className={i18n.language == 'en' ? 'active' : ''}
-                        onClick={() => changeLang('en')}
-                    >ENG</button>
-                    </div>
+        <>
+            <header
+                className={isScrolled ? 'header scrolled' : 'header'}
+                ref={headerRef}>
+                <div className="inner">
+                    <h1>
+                        <Logo />
+                    </h1>
+                    <nav>
+                        <ul className="gnb">
+                            {menus.map((menu, index) => {
+                                const id = menuIds[index]
+                                return (
+                                    <li key={id} className={activeId === id ? 'active' : ''}>
+                                        <a href={`#${id}`} onClick={() => setActiveId(id)}>
+                                            {menu}
+                                        </a>
+                                    </li>
+                                )
+                            })}
+                        </ul>
+                    </nav>
+                    {langButtons}
+                    <button
+                        type='button'
+                        className={isOpen ? 'menu-btn open' : 'menu-btn'}
+                        aria-label={isOpen ? '메뉴 닫기' : '메뉴 열기'}
+                        aria-expanded={isOpen}
+                        onClick={() => setIsOpen((prev) => !prev)}
+
+                    >
+                        <span />
+                        <span />
+                    </button>
+                </div>
+            </header>
+
+            <div className={isOpen? "m-menu open":"m-menu"}>
+                <ul className="m-gnb">
+                    {menus.map((menu, index) => (
+                        <li key={menuIds[index]} style={{ '--i': index }}>
+                            <a href={`#${menuIds[index]}`} onClick={closeMenu}>
+                                {menu}
+                                <span className="arrow">→</span>
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+                <div className="m-bottom">
+                    {langButtons}
+                    <small>
+                        2026 HANSHIN
+                    </small>
                 </div>
             </div>
-        </header>
+        </>
     )
 }
 
