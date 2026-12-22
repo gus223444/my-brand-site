@@ -24,6 +24,11 @@
     flex: 3;
 }
 
+.business .cards li.active .text h3 {
+    font-size: 36px;
+    transition: .5s;
+}
+
 .business .cards li img {
     width: 100%;
     height: 100%;
