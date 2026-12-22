@@ -15,7 +15,7 @@ const useLoopSlider = (total) => {
 
     }
 
-    return { current, getOffset, goNext, goPrev, setCurrent }
+    return { current, getOffset,goNext,goPrev,setCurrent}
 }
 
 export default useLoopSlider

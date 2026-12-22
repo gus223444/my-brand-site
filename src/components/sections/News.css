@@ -2,7 +2,7 @@
     overflow: hidden;
 }
 
-.news .btn.sm {
+.news .btn {
     position: absolute;
     right: 0;
     top: 50%;
@@ -53,7 +53,6 @@
 }
 
 .news .arrows {
-    position: relative;
     display: flex;
     justify-content: flex-end;
     gap: 12px;

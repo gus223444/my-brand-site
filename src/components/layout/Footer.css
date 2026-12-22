@@ -10,6 +10,15 @@
     align-items: center;
 }
 
+.footer .logo {
+    color: #fff;
+    opacity: 0.5;
+}
+
+.footer .logo .mark span+span {
+    background-color: #8d8d8d;
+}
+
 .footer .family {
     position: relative;
     width: 240px;
@@ -30,11 +39,19 @@
 }
 
 .footer .family button .arrow {
-    transition: transform 0.3s;
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid currentColor;
+    /* 아래 방향 꽉 찬 삼각형 */
+    transition: transform 0.1s;
+    /* transform-origin: center center; */
 }
 
 .footer .family.open button .arrow {
     transform: rotate(180deg);
+    /* ^ 모양 */
 }
 
 .footer .family ul {
@@ -65,10 +82,6 @@
     margin-top: 62px;
     padding-bottom: 38px;
     border-bottom: 1px solid #333;
-}   
-
-.footer .fnb li a:hover {
-    color: #666;
 }
 
 .footer .bottom {
@@ -105,26 +118,24 @@
     bottom: 40px;
     opacity: 0;
     background-color: #fff;
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    align-content: center;
-    text-align: center;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
     color: #004D9F;
+    border-radius: 50%;
     border: 2px solid #6EB43F;
+    box-shadow: 0 0 5px #00000025;
+    transition: transform .3s, opacity.3s;
+    transform: translateY(10px);
+    opacity: 0;
 }
 
 .top-btn.show {
+    transform: translateY(0px);
     opacity: 1;
-}
-
-.footer .logo {
-    background-image: url(/public/images/logos/white-logo-eng.svg);
-    background-repeat: no-repeat;
-    background-size: contain;
-    width: 150px;
-    height: 30px;
-    opacity: 0.5;
 }
 
 .link {

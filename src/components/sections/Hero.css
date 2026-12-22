@@ -33,7 +33,7 @@
 }
 
 .hero .text {
-    animation: heroUp 0.8 both;
+    animation: heroUp 0.8s both;
 }
 
 .hero .eyebrow {
@@ -44,7 +44,7 @@
 
 .hero p:last-of-type {
     font-size: 20px;
-
+    opacity: .8;
 }
 
 @keyframes heroUp {
@@ -74,7 +74,7 @@
 }
 
 .hero .count span {
-    opacity: 7;
+    opacity: .7;
     font-size: 14px;
 }
 
@@ -115,34 +115,50 @@
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    border: 1px solid #ffffff5e;
+    border: 1px solid #ffffffb5;
     background-color: transparent;
-    color: #ffffff77;
+    color: #ffffffd1;
 }
 
 .hero .buttons button:hover {
     border: 1px solid #fff;
     color: #fff;
+
 }
 
 .hero .scroll {
     margin-left: auto;
     font-size: 13px;
     font-weight: 700;
+    display: flex;
+    gap: 5px;
 }
+
+@keyframes scroll-up {
+    from {
+        transform: translateY(5px);
+    }
+
+    to {
+        transform: translateY(-5px);
+    }
+}
+
+.hero .scroll span {
+    display: block;
+    animation: scroll-up 1s alternate infinite linear;
+}
+
 
 @media (max-width:1024px) {
     .hero {
         height: 720px;
     }
 
-    .hero .eyebrow {
-        font-size: 14px;
-    }
-
     .hero h1 {
         font-size: 48px;
         margin: 19px 0 29px;
+
     }
 
     .hero p:last-of-type {
@@ -188,22 +204,12 @@
 
     .hero .bar {
         width: 120px;
+        margin-left: 10px;
     }
 
-    .hero h1 {
-        font-size: 30px;
-    }
-
-    .hero p:last-of-type {
-        font-size: 15px;
-    }
-
-    .hero .eyebrow {
-        font-size: 12px;
-    }
-    .hero .buttons button{
+    .hero .buttons button {
         width: 32px;
         height: 32px;
-        font-size: 12px;
+        font-size: 11px;
     }
 }

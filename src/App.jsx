@@ -13,29 +13,29 @@ import Lenis from 'lenis'
 import { useEffect } from 'react'
 function App() {
 
-  useEffect(() => {
-    const lenis = new Lenis({
-      duration: 1.2,
-      autoRaf: true,
-      anchors: { offset: -70 }
-    })
-    return () => lenis.destroy()
+  useEffect(()=>{
+      const lenis = new Lenis({
+        duration:1.2,
+        autoRaf:true,
+        anchors:{offset:-70}
+      })
+      return ()=>lenis.destroy()
 
-  }, [])
+  },[])
 
   return (
     <>
-      <Header />
+      <Header/>
       <main>
-        <Hero />
-        <About />
-        <Business />
-        <Sustainability />
-        <Projects />
-        <Recruit />
-        <News />
+        <Hero/>
+        <About/>
+        <Business/>
+        <Sustainability/>
+        <Projects/>
+        <Recruit/>
+        <News/>
       </main>
-      <Footer />
+      <Footer/>
     </>
   )
 }
