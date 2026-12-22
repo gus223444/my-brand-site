@@ -136,9 +136,9 @@
         ],
         "items": [
             "ESG Management",
-            "Environmental Management",
-            "Safety & Health Management",
-            "Shared Growth Management"
+            "Environmental ",
+            "Safety & Health ",
+            "Shared Growth "
         ],
         "goTo": "Go to slide {{num}}"
     },
