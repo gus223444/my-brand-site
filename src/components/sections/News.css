@@ -48,7 +48,7 @@
 }
 
 .news .cards li:hover .overlay {
-    transform: translateY(0);
+    transform: translateY(0);   
 }
 
 .news .arrows {
