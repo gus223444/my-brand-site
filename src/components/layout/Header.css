@@ -154,6 +154,12 @@
     }
 }
 
+@media (max-width:1440px) {
+    .gnb {
+        gap: 17px;
+    }
+}
+
 @media (max-width:1024px) {
     .header .inner {
         height: 76px;
