@@ -67,6 +67,11 @@
     padding-top: 15px;
 }
 
+.business .cards li .num,
+.business .cards li .icon {
+    display: none;
+}
+
 @media (max-width:1440px) {
     .business .cards {
         height: 420px;
@@ -94,13 +99,89 @@
     }
 
     .business .cards .text h3 {
-        font-size: clamp(16px, 1.9vw, 26px);
+        font-size: clamp(18px, 1.9vw, 26px);
         white-space: nowrap;
     }
 }
 
 @media (max-width:1024px) {
-    .business .cards {
+    .business .cards { 
         flex-direction: column;
+        height: auto;
+    }
+
+    .business .cards li .num,
+    .business .cards li .icon {
+        display: block;
+        position: absolute;
+        z-index: 1;
+        color: #fff;
+    }
+
+    .business .cards li .num {
+        top: 20px;
+        left: 20px;
+    }
+
+    .business .cards li .icon {
+        top: 20px;
+        right: 20px;
+    }
+
+    .business .cards li .icon::after {
+        content: '-';
+    }
+
+    .business .cards li.active .icon::after {
+        content: '+';
+    }
+
+    .business .cards li {
+        height: 76px;
+        flex: none;
+        transition: height 0.5s;
+    }
+
+    .business .cards li::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(rgba(40, 44, 56, 0.85), rgba(0, 0, 0, 0.92));
+    }
+
+    .business .cards .text {
+        z-index: 1;
+        left: 52px;
+        right: 56px;
+        top: 18px;
+        bottom: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .business .cards li.active {
+        height: 280px;
+        flex: none;
+    }
+
+    .business .cards li.active .text {
+        left: 20px;
+        right: 20px;
+        top: auto;
+        bottom: 24px;
+    }
+
+    .business .cards li .text h3 {
+        order: -1;
+    }
+
+    .business .cards .text p:first-child {
+        font-size: 12px;
+    }
+
+    .business .cards li.active .text h3 {
+        font-size: 26px;
+        margin: 4px 0;
+        order: 0;
     }
 }
