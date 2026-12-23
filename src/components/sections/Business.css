@@ -24,6 +24,10 @@
     flex: 3;
 }
 
+.business .cards li .text h3 {
+    transition: .5s;
+}
+
 .business .cards li.active .text h3 {
     font-size: 36px;
     transition: .5s;
@@ -158,6 +162,7 @@
         bottom: auto;
         display: flex;
         flex-direction: column;
+        transition: .5s;
     }
 
     .business .cards li.active {
@@ -170,6 +175,7 @@
         right: 20px;
         top: auto;
         bottom: 24px;
+        transition: .5s;
     }
 
     .business .cards li .text h3 {
