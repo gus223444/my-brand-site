@@ -43,13 +43,12 @@
     background-color: #0000009a;
     color: #fff;
     height: 40px;
-    opacity: 0;
-    transform: opacity .3s;
+    transform: translateY(-100%);
     transition: all .3s;
 }
 
 .news .cards li:hover .overlay {
-    opacity: 1;
+    transform: translateY(0);
 }
 
 .news .arrows {
