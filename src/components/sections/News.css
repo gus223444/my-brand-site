@@ -26,6 +26,7 @@
     aspect-ratio: 240 / 268;
     overflow: hidden;
     transition: transform 0.5s;
+    cursor: pointer;
 }
 
 .news .cards li img {
