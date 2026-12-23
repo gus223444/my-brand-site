@@ -3,18 +3,19 @@
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center;
-    font-size: 35px;
+    width: 180px;
+    height: 25px;
     transition: background-color .6s ease-in-out
 }
 
 .logo a {
     opacity: 0;
+    font-size: 33px;
 }
 
 .header.scrolled .logo {
     background-image: url(/public/images/logos/gray-logo-eng.svg);
     transform: scale(.85);
-
 }
 
 .header.scrolled .logo a {
