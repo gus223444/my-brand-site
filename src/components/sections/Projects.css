@@ -133,7 +133,7 @@
     .projects .photo p {
         position: static;
         opacity: 1;
-        transform: translateY(267%);
+        transform: translateY(245%);
         padding: 14px 20px;
         background-color: #000;
         font-size: 17px;
@@ -141,7 +141,7 @@
     }
 
     .projects .photo:hover p {
-        transform: translateY(267%);
+        transform: translateY(245%);
     }
 
     .projects .photo p small {

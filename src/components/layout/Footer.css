@@ -1,30 +1,26 @@
 .footer {
     background-color: #161616;
-    color: #aaa;
-    padding: 62px 0 67px
+    color:#aaa;
+    padding:62px 0 67px
 }
 
-.footer .top {
+.footer .top{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-
 .footer .logo {
     color: #fff;
     opacity: 0.5;
 }
-
-.footer .logo .mark span+span {
+.footer .logo .mark span+span{
     background-color: #8d8d8d;
 }
-
 .footer .family {
     position: relative;
     width: 240px;
 }
-
-.footer .family button {
+.footer .family button{
     width: 100%;
     height: 46px;
     display: flex;
@@ -33,49 +29,42 @@
     padding: 0 18px;
     background: none;
     border: 1px solid #555;
-    color: #ddd;
+    color:#ddd;
     border-radius: 4px;
     font-size: 13px;
 }
-
 .footer .family button .arrow {
     width: 0;
     height: 0;
     border-left: 4px solid transparent;
     border-right: 4px solid transparent;
-    border-top: 4px solid currentColor;
-    /* 아래 방향 꽉 찬 삼각형 */
+    border-top: 4px solid currentColor; 
     transition: transform 0.1s;
-    /* transform-origin: center center; */
 }
-
 .footer .family.open button .arrow {
-    transform: rotate(180deg);
-    /* ^ 모양 */
+    transform:  rotate(180deg);   
 }
 
 .footer .family ul {
     position: absolute;
     left: 0;
     right: 0;
-    bottom: 52px;
+    bottom:52px;
     background-color: #222;
     border: 1px solid #555;
     border-radius: 4px;
     padding: 8px 0;
 }
 
-.footer .family ul li a {
+.footer .family ul li a{
     display: block;
-    padding: 8px 18px;
-    color: #ccc
+    padding:8px 18px;
+    color:#ccc
 }
-
-.footer .family ul li a:hover {
+.footer .family ul li a:hover{
     background-color: #333;
-    color: #fff
+    color:#fff
 }
-
 .footer .fnb {
     display: flex;
     gap: 42px;
@@ -83,7 +72,9 @@
     padding-bottom: 38px;
     border-bottom: 1px solid #333;
 }
-
+.footer .fnb li a:hover {
+    color: #777;
+}
 .footer .bottom {
     display: flex;
     justify-content: space-between;
@@ -95,10 +86,9 @@
     font-style: normal;
     line-height: 25px;
 }
-
 .footer .policy {
     display: flex;
-    gap: 28px
+    gap:28px
 }
 
 .footer .policy .strong {
@@ -111,7 +101,7 @@
     color: #777;
 }
 
-.top-btn {
+.top-btn{
     position: fixed;
     z-index: 10;
     right: 40px;
@@ -124,36 +114,57 @@
     justify-content: center;
     align-items: center;
     font-size: 14px;
-    color: #004D9F;
+    color:#fff;
     border-radius: 50%;
     border: 2px solid #6EB43F;
-    box-shadow: 0 0 5px #00000025;
-    transition: transform .3s, opacity.3s;
+    transition: transform .3s,opacity.3s;
     transform: translateY(10px);
     opacity: 0;
 }
-
-.top-btn.show {
+.top-btn.show{
     transform: translateY(0px);
     opacity: 1;
 }
-
-.link {
-    margin-top: 40px;
-    color: #777;
+@media (max-width:1024px) {
+    .footer .bottom{
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 30px;
+    }
+    .footer .family{
+        width: 200px;
+    }
+    .footer .fnb{
+        margin-top: 50px;
+        gap: 20px;
+        font-size: 14px;
+    }
+    .footer .copy{
+        margin-top: 30px;
+    }
+    .footer .family button{
+        height: 40px;
+    }
+    .top-btn{
+        right: 20px;
+        bottom: 20px;
+  
+    }
 }
+@media (max-width:767px) {
+.footer .top{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
 
-.link:hover .source {
-    opacity: 1;
-    transition: .3s;
 }
-
-.source {
-    opacity: 0;
-    width: 450px;
-    transition: .3s;
+.footer .family{
+    width: 100%;
 }
-
-.picture {
-    width: 120px;
+.footer .fnb{
+    display: none;
+}
+.footer address{
+    line-height: 1.7;
+}
 }

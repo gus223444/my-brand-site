@@ -78,17 +78,6 @@ const Footer = () => {
             <a href="#" >{t('footer.terms')}</a>
           </div>
         </div>
-        <p className="copy">
-          {t('footer.copy')}
-        </p>
-        <div className='link'>
-          <p className="picture">
-            {t('footer.picture')}
-          </p>
-          <p className="source">
-            {t('footer.source')}
-          </p>
-        </div>
       </div>
       <a href="#top"
         onClick={scrollToTop}
