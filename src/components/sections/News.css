@@ -112,47 +112,4 @@
         font-size: 19px;
     }
 
-    .news .arrows {
-        display: none;
-    }
-
-    .news .viewport {
-        overflow: hidden;
-        touch-action: pan-y;
-        user-select: none;
-        cursor: grab;
-    }
-
-    .news .viewport:active {
-        cursor: grabbing;
-    }
-
-    .news .progress {
-        display: block;
-        height: 2px;
-        margin-top: 30px;
-
-        background: #ddd;
-    }
-
-    .news .progress span {
-        display: block;
-        height: 100%;
-        background: #111;
-        transition: width 0.4s;
-    }
-
-    .news .progress {
-        display: block;
-        height: 2px;
-        margin-top: 28px;
-        background: #ddd;
-    }
-
-    .news .progress span {
-        display: block;
-        height: 100%;
-        background: #111;
-        transition: width 0.4s;
-    }
 }
