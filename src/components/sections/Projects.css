@@ -88,6 +88,10 @@
         height: 320px;
     }
 
+    .projects .photo p {
+        padding: 20px 40px 20px;
+    }
+
     .projects .desc {
         padding: 0 40px;
     }

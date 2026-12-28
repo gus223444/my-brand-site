@@ -2,7 +2,7 @@
   background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(/public/images/recruit/recruit-1.jpg) center;
   color: #fff;
   text-align: center;
-  height: 460px;
+  height: auto;
 }
 
 .recruit h2 {
@@ -21,15 +21,4 @@
   justify-content: center;
   gap: 32px;
   margin-top: 50px;
-}
-
-@media (max-width:1024px) {
-  .recruit {
-    height: 350px;
-  }
-}
-@media (max-width:767px) {
-  .recruit {
-    height: 400px;
-  }
 }
