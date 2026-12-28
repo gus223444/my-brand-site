@@ -80,15 +80,14 @@
 
     .news .cards li .overlay {
         opacity: 1;
-        background: transparent;
-        align-items: flex-start;
-        justify-content: flex-start;
-        padding: 32px 24px;
+    }
+
+    .news .cards li .overlay {
+        height: 10%;
     }
 
     .news .cards li .overlay h3 {
-        font-size: 22px;
-        color: #000;
+        font-size: 20px;
     }
 }
 
@@ -100,12 +99,6 @@
     .news .cards li {
         flex-basis: calc((100% - 18px) / 1.6);
         aspect-ratio: 260 / 300;
-
-    }
-
-    .news .cards li .overlay {
-        background: linear-gradient(transparent 50%, rgba(0, 0, 0, 0.55));
-        padding: 24px;
     }
 
     .news .cards li .overlay h3 {
